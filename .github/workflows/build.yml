@@ -4,11 +4,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 1
+      - name: Clone repository
+        run: |
+          rm -rf * .[!.]* 2>/dev/null || true
+          git clone https://github.com/engrSomraT24/SG-Hackbar.git .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
