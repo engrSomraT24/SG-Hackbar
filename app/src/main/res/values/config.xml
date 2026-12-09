@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- ★★★ এখানে আপনার সাইটের Open The Door পেজের লিংক বসান (https সহ) ★★★ -->
-    <string name="start_url" translatable="false">https://YOUR-SITE.com/?p=sg_door</string>
-</resources>

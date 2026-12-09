@@ -1,7 +1,0 @@
-<resources>
-    <style name="Theme.SG" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/sg_black</item>
-        <item name="android:statusBarColor">@color/sg_black</item>
-        <item name="android:navigationBarColor">@color/sg_black</item>
-    </style>
-</resources>
