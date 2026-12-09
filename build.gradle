@@ -1,32 +1,3 @@
 plugins {
-    id 'com.android.application'
-}
-
-android {
-    namespace 'com.sigma.hackbar'
-    compileSdk 34
-
-    defaultConfig {
-        applicationId 'com.sigma.hackbar'
-        minSdk 26
-        targetSdk 34
-        versionCode 1
-        versionName '1.0'
-    }
-
-    buildTypes {
-        release {
-            minifyEnabled false
-            // সহজে ইনস্টল করার জন্য ডিবাগ কী দিয়েই সাইন হয় (Play Store-এর জন্য নিজের কী লাগবে)
-            signingConfig signingConfigs.debug
-        }
-    }
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
-    }
-}
-
-dependencies {
-    implementation 'androidx.webkit:webkit:1.11.0'
+    id 'com.android.application' version '8.5.2' apply false
 }
